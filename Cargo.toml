@@ -1,0 +1,12 @@
+[package]
+name = "eco-legal-audit-registry"
+version = "1.0.0"
+edition = "2024"
+
+[lib]
+name = "eco_legal_audit_registry"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-legal-audit-registry"
+path = "src/main.rs"
