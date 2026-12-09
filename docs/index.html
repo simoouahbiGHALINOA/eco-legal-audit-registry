@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legal Audit Registry</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+    body { max-width: 880px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    main { background: white; border: 1px solid #dce4ef; border-radius: 14px; padding: 2rem; box-shadow: 0 12px 35px #17203312; }
+    h1 { line-height: 1.2; } a { color: #124e96; }
+    .notice { border-left: 4px solid #2866a8; padding: .75rem 1rem; background: #f2f7fc; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Legal Audit Registry</h1>
+  <p>A Rust library for append-only binary legal event logs, SHA-256 hash chaining, and integrity verification.</p>
+  <ul>
+    <li>Links each record to its predecessor and sequence number.</li>
+    <li>Verifies the entire log when opening and before appending.</li>
+    <li>Stores opaque references and evidence digests—not confidential evidence itself.</li>
+  </ul>
+  <p class="notice">Hash chaining provides tamper evidence, not access control, tamper prevention, trusted timestamps, or legal certification. Protect the file and coordinate writers. Do not publish privileged matter details.</p>
+  <p><a href="https://github.com/simoouahbighalinoa/eco-legal-audit-registry">Source repository</a> · <a href="architecture.md">Architecture</a></p>
+</main>
+</body>
+</html>

@@ -1,7 +1,10 @@
-[package]
+﻿[package]
 name = "eco-legal-audit-registry"
 version = "1.0.0"
 edition = "2024"
+
+[dependencies]
+sha2 = "0.10"
 
 [lib]
 name = "eco_legal_audit_registry"
