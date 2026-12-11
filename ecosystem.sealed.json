@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-legal-audit-registry",
+  "iv": "g8xN9VNEeYcSAJsH",
+  "authTag": "sPjYy-27g5QR_6uJzRJVZA",
+  "ciphertext": "9TYPDx-ZwDTViLFK2HdwgcGUybxIUBHX3nh0K5bZGHh3DvzRrr-eREQjj3r-687LBsUSqk1bszc1HO5ZcEMd_ZE2Th21AIZadaYjxj70vZTwYr3GOWofxSM2TYsWQC1YDyYBzE-XAeAZzmqg700YdtljwbQ68GWi9ZuxEb8BTgAcQXecuaWQU0yEkXKTsKk7cGN4CExFLrlhBgXu2e-M8JyV2DQ42g9rRz4oisK09iaVNGbyKpGR9OMmJq4h9FZDzP2CoVM8dZFxPepEUCP0e-kRHNsUqTyhe3ljvPgC0dOjzu-xnEIGyvglzSL9pjIBDYw4n2HL6X9U6tPWSwW3JCbG6IZx1RPTfb_YRaQvhhDo_EIkalx1vXE_vHmVRW-DuFsDwFxrL2ilCpoplSxBL03WMGiozff1AvUtlvFU5Q41efriRMvNkA9RobDWwKsgxfRcJpZkNiJnsbzeZiedaXXgTC0e1_jcrzLqZWcMPol8M4U2QXqGfyDI2Ofe2TBgkik8rZj3ZYNAq0C9iHUm0gwVwK3jpF1FGeE4jCTvdMtZlBaF7mo0yyHUXFm1eTe8DapAJME4SDlZxoQWavWI9htPLsjxggUwtcIM13H_LTMMLTLzDfiUj5BdbAsGYNLcteIg0hSFB6m6mffcYaWI-1zaCJF5wJRgj1pS7LALoRYXm40xzKAuorrkqrnX9YPs83MuGggIJrsPxi9sDbQLSZ5hiFW-wjcFF-mtY6yupY3jwhxah2IIyH4Xv40oEw",
+  "encryptedAt": "2026-12-11T08:48:52.523Z"
+}
