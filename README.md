@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## ⚖️ 📜 📋 🔏 🧰 🌮 🦋 Legal Audit Registry
 
-**Legal Audit Registry** - Rust legal audit registry with append-only SHA-256 event chains, binary persistence, and full-history tamper verification.
+**About:** Rust legal audit registry with append-only SHA-256 event chains, binary persistence, and full-history tamper verification.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-audit-registry/](https://simoouahbighalinoa.github.io/eco-legal-audit-registry/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
